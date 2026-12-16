@@ -1,0 +1,104 @@
+{
+    "projects": [
+        {
+            "name": "Chakra Soft UI Version",
+            "icon": "bi bi-palette-fill text-purple",
+            "members": 5,
+            "budget": "$14,000",
+            "completion": 60
+        },
+        {
+            "name": "Add Progress Track",
+            "icon": "bi bi-triangle-fill text-primary",
+            "members": 2,
+            "budget": "$3,000",
+            "completion": 10
+        },
+        {
+            "name": "Fix Platform Errors",
+            "icon": "bi bi-slack text-info",
+            "members": 2,
+            "budget": "Not set",
+            "completion": 100
+        },
+        {
+            "name": "Launch our Mobile App",
+            "icon": "bi bi-spotify text-success",
+            "members": 4,
+            "budget": "$32,000",
+            "completion": 100
+        },
+        {
+            "name": "Add the New Pricing Page",
+            "icon": "bi bi-diamond-fill text-primary",
+            "members": 5,
+            "budget": "$400",
+            "completion": 25
+        },
+        {
+            "name": "Redesign New Online Shop",
+            "icon": "bi bi-linkedin text-danger",
+            "members": 2,
+            "budget": "$7,600",
+            "completion": 40
+        }
+    ],
+    "orders": [
+        {
+            "title": "$2400, Design changes",
+            "icon": "bi bi-bell-fill completion",
+            "date": "22 DEC 7:20 PM"
+        },
+        {
+            "title": "New order #4219423",
+            "icon": "bi bi-file-earmark-code-fill text-danger",
+            "date": "21 DEC 11:21 PM"
+        },
+        {
+            "title": "Server Payments for April",
+            "icon": "bi bi-cart-fill text-primary",
+            "date": "21 DEC 9:28 PM"
+        },
+        {
+            "title": "New card added for order #3210145",
+            "icon": "bi bi-credit-card-fill text-warning",
+            "date": "20 DEC 3:52 PM"
+        },
+        {
+            "title": "Unlock packages for Development",
+            "icon": "bi bi-box-seam-fill text-purple",
+            "date": "19 DEC 11:35 PM"
+        },
+        {
+            "title": "New order #9851258",
+            "icon": "bi bi-palette-fill text-purple",
+            "date": "18 DEC 4:41 PM"
+        }
+    ],
+    "stats": [
+        {
+            "label": "Users",
+            "icon": "bi bi-wallet-fill mini-icon",
+            "value": "32,984",
+            "progress": 65
+        },
+        {
+            "label": "Clicks",
+            "icon": "bi bi-rocket-fill mini-icon",
+            "value": "2,42m",
+            "progress": 85
+        },
+        {
+            "label": "Sales",
+            "icon": "bi bi-cart-fill mini-icon",
+            "value": "2,400$",
+            "progress": 40
+        },
+        {
+            "label": "Items",
+            "icon": "bi bi-wrench mini-icon",
+            "value": "320",
+            "progress": 60
+        }
+    ]
+}
